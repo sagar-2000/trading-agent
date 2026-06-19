@@ -1,0 +1,37 @@
+# Secrets — never commit
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Models (large binaries — train locally or document separately)
+models/
+
+# Logs
+logs/
+*.log
+
+# Data cache
+data/cache/
+data/*.csv
+data/*.parquet
+*.pkl
+
+# MLflow
+mlruns/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

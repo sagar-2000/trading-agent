@@ -1,0 +1,32 @@
+# Core
+numpy==1.26.4
+pandas==2.2.2
+python-dotenv==1.0.1
+
+# Market Data
+yfinance==0.2.40
+pandas-ta==0.3.14b
+
+# RL
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+torch==2.3.0
+
+# AI Layer
+anthropic==0.28.0
+
+# Backtesting
+vectorbt==0.26.2
+
+# Broker (paper trading)
+alpaca-py==0.26.0
+
+# Monitoring
+streamlit==1.35.0
+plotly==5.22.0
+
+# Alerts
+python-telegram-bot==21.3
+
+# Experiment tracking
+mlflow==2.13.0
